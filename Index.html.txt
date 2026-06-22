@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koto Paul Mabula | Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background: #0a66c2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #0a66c2;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+      background: white;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      border-bottom: 2px solid #0a66c2;
+      padding-bottom: 10px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #0a66c2;
+      color: white;
+      padding: 5px 10px;
+      margin: 5px;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #333;
+      color: white;
+      margin-top: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #0a66c2;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #084a96;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Koto Paul Mabula</h1>
+  <p>Diploma in Information Technology (2024)</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>I am a passionate IT graduate with a Diploma in Information Technology obtained in 2024. I am interested in software development, IT support, and building modern digital solutions.</p>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <ul>
+    <li><strong>Diploma in Information Technology</strong> - 2024</li>
+    <li><strong>Lesotho General Certificate of Secondary Education</strong> - 2019</li>
+  </ul>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Computer Networking</span>
+    <span>Technical Support</span>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: mabulakoto@email.com</p>
+  <button onclick="showMessage()">Click Me</button>
+</section>
+
+<footer>
+  <p>&copy; 2026 Koto Paul Mabula</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("Thank you for visiting Koto Paul Mabula's portfolio website!");
+  }
+</script>
+
+</body>
+</html>
